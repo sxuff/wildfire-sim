@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+    <title>WILDFIRE // procedural fire ecology simulation</title>
+    <link rel="stylesheet" href="/src/ui/styles.css" />
+  </head>
+  <body>
+    <div id="app" data-scene="boot">
+      <canvas id="gl"></canvas>
+      <div id="ui-root"></div>
+      <div id="tactical" hidden></div>
+      <div id="intro-title" hidden>
+        <div class="it-kicker">A PROCEDURAL ECOSYSTEM</div>
+        <div class="it-name">WILDFIRE</div>
+        <div class="it-sub">real-time fire behaviour simulation</div>
+      </div>
+      <div id="fatal" hidden>
+        <div>
+          <h1>WebGL 2 unavailable</h1>
+          <p>This simulation needs a WebGL 2 capable desktop GPU.</p>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

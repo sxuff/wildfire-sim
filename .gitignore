@@ -1,0 +1,18 @@
+# deps / build output
+node_modules/
+dist/
+out/
+
+# test + capture artifacts
+test-results/
+playwright-report/
+tests/*.png
+*.mp4
+*.gif
+*.log
+
+# local tooling & scratch (contain machine-specific paths)
+.claude/
+_build.sh
+_test.sh
+_tsc.sh
